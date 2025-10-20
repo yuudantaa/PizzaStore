@@ -1,0 +1,769 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\checkout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\checkout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\myorders.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\myorders.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\configurepizzadialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\configurepizzadialog.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8122C04-66AA-41CA-B21E-7BB57211967A}|TestPizza\\TestPizza.Web.Client\\TestPizza.Web.Client.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.web.client\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{B8122C04-66AA-41CA-B21E-7BB57211967A}|TestPizza\\TestPizza.Web.Client\\TestPizza.Web.Client.csproj|solutionrelative:testpizza\\testpizza.web.client\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|solutionrelative:testpizza\\testpizza\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|solutionrelative:testpizza\\testpizza\\wwwroot\\app.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\counter.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\dto\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\dto\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\dto\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\dto\\pizzadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\dto\\pizzadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\testpizza.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\testpizza.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\method\\orderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\method\\orderstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\model\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\model\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\data\\specialsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\data\\specialsdata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\data\\seeddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\data\\pizzastorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\data\\pizzastorecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\data\\ispecials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\data\\ispecials.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\controllers\\specialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\controllers\\specialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\testpizza.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\testpizza.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\orderwithstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\pizzatopping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\topping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\pizza.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8B010DB-6CBB-4C2A-804D-12CEEDFF1F1F}|TestPizza\\TestPizza.Web\\TestPizza.Web.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F8B010DB-6CBB-4C2A-804D-12CEEDFF1F1F}|TestPizza\\TestPizza.Web\\TestPizza.Web.csproj|solutionrelative:testpizza\\testpizza.web\\components\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|solutionrelative:testpizza\\testpizza\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8122C04-66AA-41CA-B21E-7BB57211967A}|TestPizza\\TestPizza.Web.Client\\TestPizza.Web.Client.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8122C04-66AA-41CA-B21E-7BB57211967A}|TestPizza\\TestPizza.Web.Client\\TestPizza.Web.Client.csproj|solutionrelative:testpizza\\testpizza.web.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8B010DB-6CBB-4C2A-804D-12CEEDFF1F1F}|TestPizza\\TestPizza.Web\\TestPizza.Web.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8B010DB-6CBB-4C2A-804D-12CEEDFF1F1F}|TestPizza\\TestPizza.Web\\TestPizza.Web.csproj|solutionrelative:testpizza\\testpizza.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\model\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\model\\pizzaspecial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza.backend\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66C5583B-01FA-480E-A24F-D4AB27EF9776}|TestPizza.Backend\\TestPizza.Backend.csproj|solutionrelative:testpizza.backend\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\pages\\weather.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza\\testpizza.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|solutionrelative:testpizza\\testpizza\\testpizza.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{BF034B4D-13FC-4CCE-B5D2-286EA95B174D}|TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj|solutionrelative:testpizza\\testpizza.shared\\layout\\mainlayout.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|d:\\materi kuliah\\mobilemauiapp\\testpizza\\testpizza\\testpizza\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4E5A831A-52B9-429C-94C9-23AE09C52DF0}|TestPizza\\TestPizza\\TestPizza.csproj|solutionrelative:testpizza\\testpizza\\wwwroot\\index.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web.Client\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Web.Client\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web.Client\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TestPizza\\TestPizza.Web.Client\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAO8CAAAAAAAAAAAcwAIDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T15:03:55.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConfigurePizzaDialog.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\ConfigurePizzaDialog.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\ConfigurePizzaDialog.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\ConfigurePizzaDialog.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\ConfigurePizzaDialog.razor",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAqwCEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T02:30:12.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Home.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\Home.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Home.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\Home.razor",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAqwGcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T02:20:21.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MyOrders.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\MyOrders.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\MyOrders.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\MyOrders.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\MyOrders.razor",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T04:41:10.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Checkout.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Checkout.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\Checkout.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Checkout.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\Checkout.razor",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAAI8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-18T03:46:50.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Controllers\\OrdersController.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:21:15.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Counter.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Counter.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\Counter.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Counter.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\Counter.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T03:41:50.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "app.css",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\app.css",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza\\wwwroot\\app.css",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\app.css",
+              "RelativeToolTip": "TestPizza\\TestPizza\\wwwroot\\app.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T15:02:09.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TestPizza\\TestPizza\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAMsCAAAAAAAAAAAcwBcDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T15:02:14.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\wwwroot\\css\\site.css",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABUAAAAAAAAAAAAcwCEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-18T15:02:38.058Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\Address.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Address.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:07:54.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\Order.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Order.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:04:02.544Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Pizza.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\Pizza.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Pizza.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\Pizza.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:05:27.414Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderResponse.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\OrderResponse.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\DTO\\OrderResponse.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\OrderResponse.cs",
+              "RelativeToolTip": "TestPizza.Backend\\DTO\\OrderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:19:38.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OrderDTO.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\OrderDTO.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\DTO\\OrderDTO.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\OrderDTO.cs",
+              "RelativeToolTip": "TestPizza.Backend\\DTO\\OrderDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:41:00.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PizzaDTO.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\PizzaDTO.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\DTO\\PizzaDTO.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\DTO\\PizzaDTO.cs",
+              "RelativeToolTip": "TestPizza.Backend\\DTO\\PizzaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T14:41:45.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TestPizza.Backend.csproj",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\TestPizza.Backend.csproj",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\TestPizza.Backend.csproj",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\TestPizza.Backend.csproj",
+              "RelativeToolTip": "TestPizza.Backend\\TestPizza.Backend.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T14:12:36.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderState.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Method\\OrderState.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Method\\OrderState.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Method\\OrderState.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Method\\OrderState.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:38:21.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Program.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Program.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Program.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwCoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:24:48.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Topping.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\Topping.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\Topping.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\Topping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:06:36.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PizzaTopping.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\PizzaTopping.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\PizzaTopping.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\PizzaTopping.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\PizzaTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:09:09.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PizzaSpecial.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\PizzaSpecial.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\PizzaSpecial.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\PizzaSpecial.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\PizzaSpecial.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAywBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:17:24.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrderWithStatus.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\OrderWithStatus.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Model\\OrderWithStatus.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Model\\OrderWithStatus.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Model\\OrderWithStatus.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAqwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:26:24.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "SpecialsData.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\SpecialsData.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Data\\SpecialsData.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\SpecialsData.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Data\\SpecialsData.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:20:52.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SeedData.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\SeedData.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Data\\SeedData.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\SeedData.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Data\\SeedData.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:32:56.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "PizzaStoreContext.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\PizzaStoreContext.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Data\\PizzaStoreContext.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\PizzaStoreContext.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Data\\PizzaStoreContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA4wB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:14:50.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ISpecials.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\ISpecials.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Data\\ISpecials.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Data\\ISpecials.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Data\\ISpecials.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:21:13.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SpecialsController.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Controllers\\SpecialsController.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\Controllers\\SpecialsController.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\Controllers\\SpecialsController.cs",
+              "RelativeToolTip": "TestPizza.Backend\\Controllers\\SpecialsController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T14:27:09.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "TestPizza.Shared.csproj",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\TestPizza.Shared.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-08T04:37:39.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Address.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\Address.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Address.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:07:19.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\UserInfo.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\UserInfo.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\UserInfo.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\UserInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T10:26:59.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderWithStatus.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\OrderWithStatus.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\OrderWithStatus.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\OrderWithStatus.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\OrderWithStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:25:11.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Order.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\Order.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Order.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwBQAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:25:12.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "PizzaTopping.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\PizzaTopping.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\PizzaTopping.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\PizzaTopping.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\PizzaTopping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:28:04.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Pizza.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Pizza.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\Pizza.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Pizza.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\Pizza.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAIBQwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:52:54.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Topping.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Topping.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\Topping.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\Topping.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\Topping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T03:28:14.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza\\MauiProgram.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\MauiProgram.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza\\MauiProgram.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBUAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T02:09:59.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "App.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web\\Components\\App.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Web\\Components\\App.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web\\Components\\App.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Web\\Components\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T03:36:03.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web.Client\\Program.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Web.Client\\Program.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web.Client\\Program.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Web.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T13:05:36.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web\\Program.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Web\\Program.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Web\\Program.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Web\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T01:37:35.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "PizzaSpecial.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\PizzaSpecial.cs",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Model\\PizzaSpecial.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Model\\PizzaSpecial.cs",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Model\\PizzaSpecial.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBEAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T06:56:36.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "TestPizza.Backend\\WeatherForecast.cs",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza.Backend\\WeatherForecast.cs",
+              "RelativeToolTip": "TestPizza.Backend\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T04:16:47.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Weather.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Weather.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Pages\\Weather.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Pages\\Weather.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Pages\\Weather.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T03:42:53.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "TestPizza.csproj",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\TestPizza.csproj",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza\\TestPizza.csproj",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\TestPizza.csproj",
+              "RelativeToolTip": "TestPizza\\TestPizza\\TestPizza.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T03:41:03.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "MainLayout.razor",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Layout\\MainLayout.razor",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza.Shared\\Layout\\MainLayout.razor",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza.Shared\\Layout\\MainLayout.razor",
+              "RelativeToolTip": "TestPizza\\TestPizza.Shared\\Layout\\MainLayout.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T06:59:00.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "index.html",
+              "DocumentMoniker": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\index.html",
+              "RelativeDocumentMoniker": "TestPizza\\TestPizza\\wwwroot\\index.html",
+              "ToolTip": "D:\\materi kuliah\\MobileMauiApp\\TestPizza\\TestPizza\\TestPizza\\wwwroot\\index.html",
+              "RelativeToolTip": "TestPizza\\TestPizza\\wwwroot\\index.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-10-07T03:38:59.023Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

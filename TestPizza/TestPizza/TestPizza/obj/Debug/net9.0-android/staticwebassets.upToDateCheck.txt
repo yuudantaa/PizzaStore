@@ -1,0 +1,39 @@
+wwwroot\app.css
+wwwroot\css\bootstrap\bootstrap.min.css
+wwwroot\css\bootstrap\bootstrap.min.css.map
+wwwroot\css\font\quicksand-v8-latin-300.woff
+wwwroot\css\font\quicksand-v8-latin-300.woff2
+wwwroot\css\font\quicksand-v8-latin-500.woff
+wwwroot\css\font\quicksand-v8-latin-500.woff2
+wwwroot\css\font\quicksand-v8-latin-700.woff
+wwwroot\css\font\quicksand-v8-latin-700.woff2
+wwwroot\css\font\quicksand-v8-latin-regular.woff
+wwwroot\css\font\quicksand-v8-latin-regular.woff2
+wwwroot\css\font\quicksand.css
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\img\bike.svg
+wwwroot\img\icon-512.png
+wwwroot\img\logo.svg
+wwwroot\img\pizza-slice.svg
+wwwroot\img\pizzas\bacon.jpg
+wwwroot\img\pizzas\brit.jpg
+wwwroot\img\pizzas\cheese.jpg
+wwwroot\img\pizzas\margherita.jpg
+wwwroot\img\pizzas\meaty.jpg
+wwwroot\img\pizzas\mushroom.jpg
+wwwroot\img\pizzas\pepperoni.jpg
+wwwroot\img\pizzas\salad.jpg
+wwwroot\img\user.svg
+wwwroot\index.html
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\css\bootstrap\bootstrap.min.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\app.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\css\font\quicksand.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\css\site.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\favicon.ico
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\img\bike.svg
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\img\logo.svg
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\img\pizza-slice.svg
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\img\user.svg
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza\wwwroot\index.html
