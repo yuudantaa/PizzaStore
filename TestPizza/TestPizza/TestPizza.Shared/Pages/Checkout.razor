@@ -1,0 +1,144 @@
+﻿@page "/checkout"
+@using BlazingPizza
+@using System.Text.Json
+@using TestPizza.Shared.Method
+@inject OrderState OrderState
+@inject HttpClient HttpClient
+@inject NavigationManager NavigationManager
+
+<div class="top-bar">
+    <a class="logo" href="">
+        <img src="img/logo.svg" />
+    </a>
+
+    <NavLink href="/" class="nav-tab" Match="NavLinkMatch.All">
+        <img src="img/pizza-slice.svg" />
+        <div>Get Pizza</div>
+    </NavLink>
+
+    <NavLink href="myorders" class="nav-tab">
+        <img src="img/bike.svg" />
+        <div>My Orders</div>
+    </NavLink>
+</div>
+
+<div class="main">
+    <div class="checkout-cols">
+        <div class="checkout-order-details">
+            <h4>Review order</h4>
+            @foreach (var pizza in Order.Pizzas)
+            {
+                <p>
+                    <strong>
+                        @(pizza.Size)"
+                        @pizza.Special.Name
+                        (£@pizza.GetFormattedTotalPrice())
+                    </strong>
+                </p>
+            }
+
+            <p>
+                <strong>
+                    Total price:
+                    £@Order.GetFormattedTotalPrice()
+                </strong>
+            </p>
+        </div>
+
+        <div class="checkout-delivery-address">
+            <h4>Delivery Address</h4>
+            <div class="form-group">
+                <label>Name:</label>
+                <input @bind="Order.DeliveryAddress.Name" class="form-control" placeholder="Your name" />
+            </div>
+            <div class="form-group">
+                <label>Address Line 1:</label>
+                <input @bind="Order.DeliveryAddress.Line1" class="form-control" placeholder="Street address" />
+            </div>
+            <div class="form-group">
+                <label>Address Line 2:</label>
+                <input @bind="Order.DeliveryAddress.Line2" class="form-control" placeholder="Apartment, suite, etc." />
+            </div>
+            <div class="form-group">
+                <label>City:</label>
+                <input @bind="Order.DeliveryAddress.City" class="form-control" placeholder="City" />
+            </div>
+            <div class="form-group">
+                <label>Region:</label>
+                <input @bind="Order.DeliveryAddress.Region" class="form-control" placeholder="State/Region" />
+            </div>
+            <div class="form-group">
+                <label>Postal Code:</label>
+                <input @bind="Order.DeliveryAddress.PostalCode" class="form-control" placeholder="Postal code" />
+            </div>
+        </div>
+    </div>
+
+    <button class="checkout-button btn btn-warning" @onclick="PlaceOrder" disabled=@(isSubmitting || !IsAddressValid())>
+        Place order
+    </button>
+</div>
+
+@code {
+    Order Order => OrderState.Order;
+
+    bool isSubmitting;
+
+    bool IsAddressValid()
+    {
+        var addr = Order.DeliveryAddress;
+        return !string.IsNullOrWhiteSpace(addr.Name) &&
+               !string.IsNullOrWhiteSpace(addr.Line1) &&
+               !string.IsNullOrWhiteSpace(addr.City) &&
+               !string.IsNullOrWhiteSpace(addr.Region) &&
+               !string.IsNullOrWhiteSpace(addr.PostalCode);
+    }
+
+    async Task PlaceOrder()
+    {
+        if (!IsAddressValid())
+        {
+            return;
+        }
+
+        isSubmitting = true;
+        try
+        {
+            // Create a simplified order DTO for sending to backend
+            var orderDto = new
+            {
+                DeliveryAddress = Order.DeliveryAddress,
+                Pizzas = Order.Pizzas.Select(p => new
+                {
+                    SpecialId = p.SpecialId,
+                    Size = p.Size,
+                    ToppingIds = p.Toppings?.Select(t => t.ToppingId).ToList() ?? new List<int>()
+                }).ToList()
+            };
+
+            var response = await HttpClient.PostAsJsonAsync($"https://localhost:7038/api/orders", orderDto);
+
+            if (response.IsSuccessStatusCode)
+            {
+                var jsonResponse = await response.Content.ReadFromJsonAsync<JsonElement>();
+                var newOrderId = jsonResponse.GetProperty("orderId").GetInt32();
+
+                OrderState.ResetOrder();
+                NavigationManager.NavigateTo("/myorders");
+            }
+            else
+            {
+                var errorContent = await response.Content.ReadAsStringAsync();
+                Console.WriteLine($"Error: {response.StatusCode} - {errorContent}");
+            }
+        }
+        catch (Exception ex)
+        {
+            Console.WriteLine($"Exception: {ex.Message}");
+        }
+        finally
+        {
+            isSubmitting = false;
+        }
+    }
+}

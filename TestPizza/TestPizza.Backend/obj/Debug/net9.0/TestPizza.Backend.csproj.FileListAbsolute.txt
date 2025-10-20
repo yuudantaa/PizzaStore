@@ -1,0 +1,225 @@
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.AssemblyReference.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfoInputs.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfo.cs
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.CoreCompileInputs.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.Development.json
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.json
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.staticwebassets.endpoints.json
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.exe
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.deps.json
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.runtimeconfig.json
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.pdb
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Backend.styles.css
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.development.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizz.89490118.Up2Date
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\refint\TestPizza.Backend.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.pdb
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.genruntimeconfig.cache
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\ref\TestPizza.Backend.dll
+D:\DataMaui\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.Development.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.staticwebassets.endpoints.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.exe
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.deps.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.runtimeconfig.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.pdb
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.AssemblyReference.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfoInputs.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.CoreCompileInputs.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Backend.styles.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.development.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizz.89490118.Up2Date
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\refint\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.pdb
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.genruntimeconfig.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\ref\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.Development.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\appsettings.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.staticwebassets.endpoints.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.exe
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.deps.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.runtimeconfig.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\TestPizza.Backend.pdb
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Data.Sqlite.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Sqlite.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.batteries_v2.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.core.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\browser-wasm\nativeassets\net9.0\e_sqlite3.a
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-s390x\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\bin\Debug\net9.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.AssemblyReference.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.GeneratedMSBuildEditorConfig.editorconfig
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfoInputs.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.AssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.csproj.CoreCompileInputs.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.MvcApplicationPartsAssemblyInfo.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Backend.styles.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.development.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizz.89490118.Up2Date
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\refint\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.pdb
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\TestPizza.Backend.genruntimeconfig.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza.Backend\obj\Debug\net9.0\ref\TestPizza.Backend.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza.Backend\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

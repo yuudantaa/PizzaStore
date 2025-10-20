@@ -1,0 +1,3 @@
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json

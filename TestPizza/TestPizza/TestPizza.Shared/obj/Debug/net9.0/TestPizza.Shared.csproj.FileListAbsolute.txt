@@ -1,0 +1,138 @@
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.AssemblyReference.cache
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfoInputs.cache
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfo.cs
+D:\materi kuliah\Ini Maui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.CoreCompileInputs.cache
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.AssemblyReference.cache
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfoInputs.cache
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfo.cs
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.CoreCompileInputs.cache
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.runtime.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.endpoints.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.deps.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.dll
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.pdb
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Shared.styles.css
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\projectbundle\TestPizza.Shared.bundle.scp.css
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ywfssu5roz-z5jyisouil.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\dejhz5xelz-7trb2i0i7p.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gt1qm12kzi-wectlz5c0t.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gskyhxxi0r-ncetp8mlyh.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\a5aeqkmacl-61n19gt1b8.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ujht1m3u0w-t85h72ba0q.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\c1d7c5sl0u-m1cac4k06w.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\5xf6w4z3n9-iahulk2e06.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\cmsw7287gi-a9psvnqkry.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\pu2ys03qa8-fdomzy33xm.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\nheooac9i5-fdomzy33xm.gz
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.TestPizza.Shared.props
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.TestPizza.Shared.props
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.TestPizza.Shared.props
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.dll
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\refint\TestPizza.Shared.dll
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.pdb
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\ref\TestPizza.Shared.dll
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.endpoints.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.runtime.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.deps.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.pdb
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.AssemblyReference.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfoInputs.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.CoreCompileInputs.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Shared.styles.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\projectbundle\TestPizza.Shared.bundle.scp.css
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ywfssu5roz-z5jyisouil.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\dejhz5xelz-7trb2i0i7p.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gt1qm12kzi-wectlz5c0t.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\a5aeqkmacl-61n19gt1b8.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ujht1m3u0w-t85h72ba0q.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\c1d7c5sl0u-m1cac4k06w.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\5xf6w4z3n9-iahulk2e06.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\cmsw7287gi-a9psvnqkry.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\pu2ys03qa8-fdomzy33xm.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\nheooac9i5-fdomzy33xm.gz
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\refint\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.pdb
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\ref\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.runtime.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.staticwebassets.endpoints.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.deps.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\bin\Debug\net9.0\TestPizza.Shared.pdb
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.AssemblyReference.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfoInputs.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.AssemblyInfo.cs
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.csproj.CoreCompileInputs.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\MainLayout.razor.rz.scp.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\Layout\NavMenu.razor.rz.scp.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\bundle\TestPizza.Shared.styles.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\scopedcss\projectbundle\TestPizza.Shared.bundle.scp.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ywfssu5roz-z5jyisouil.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\dejhz5xelz-7trb2i0i7p.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gt1qm12kzi-wectlz5c0t.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gskyhxxi0r-ncetp8mlyh.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\a5aeqkmacl-61n19gt1b8.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\ujht1m3u0w-t85h72ba0q.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\c1d7c5sl0u-m1cac4k06w.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\5xf6w4z3n9-iahulk2e06.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\cmsw7287gi-a9psvnqkry.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\pu2ys03qa8-fdomzy33xm.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\nheooac9i5-fdomzy33xm.gz
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.development.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssets.props
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.TestPizza.Shared.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.build.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildMultiTargeting.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets\msbuild.buildTransitive.TestPizza.Shared.props
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.pack.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\refint\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\TestPizza.Shared.pdb
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\ref\TestPizza.Shared.dll
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\compressed\gskyhxxi0r-w26igquwow.gz

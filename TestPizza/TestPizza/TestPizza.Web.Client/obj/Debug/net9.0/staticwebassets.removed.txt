@@ -1,0 +1,11 @@
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\css\bootstrap\bootstrap.min.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\css\bootstrap\bootstrap.min.css.map
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\css\font\quicksand.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\css\site.css
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\favicon.ico
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\img\bike.svg
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\img\logo.svg
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\img\pizza-slice.svg
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\img\user.svg
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\appsettings.Development.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\wwwroot\appsettings.json

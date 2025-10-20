@@ -1,0 +1,42 @@
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\DataMaui\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\NewDataMaui-main\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Web.Client\obj\Debug\net9.0\staticwebassets.build.json
+D:\materi kuliah\MobileMauiApp\TestPizza\TestPizza\TestPizza.Shared\obj\Debug\net9.0\staticwebassets.build.json
